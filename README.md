@@ -2,10 +2,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=%C4%B0lhan%20Yi%C4%9Fit%20%C5%9Eenel&fontSize=46&fontAlignY=38&desc=Computer%20Engineering%20%C2%B7%20Digital%20Design%20%C2%B7%20Data%20%C2%B7%20Backend&descAlignY=60" alt="banner" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=IYigitSenel&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-</p>
-
 ## About Me
 
 - 🎓 Computer engineering student at **Sakarya University**
@@ -34,13 +30,4 @@ Full-stack veterinary clinic system with role-based authorization, ownership che
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-
-## GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=IYigitSenel&show_icons=true&theme=tokyonight&hide_border=true" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IYigitSenel&layout=compact&theme=tokyonight&hide_border=true" alt="top languages" />
-</p>
