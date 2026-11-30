@@ -31,3 +31,17 @@ Full-stack veterinary clinic system with role-based authorization, ownership che
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+## Most Used Languages
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IYigitSenel&layout=compact&theme=tokyonight&hide_border=true" alt="top languages" />
+</p>
+
+## Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IYigitSenel/IYigitSenel/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/IYigitSenel/IYigitSenel/output/github-snake.svg" />
+  <img alt="contribution snake animation" src="https://raw.githubusercontent.com/IYigitSenel/IYigitSenel/output/github-snake.svg" />
+</picture>
